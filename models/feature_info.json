@@ -1,0 +1,279 @@
+{
+  "categorical_cols": [
+    "BusinessTravel",
+    "Department",
+    "EducationField",
+    "Gender",
+    "JobRole",
+    "MaritalStatus",
+    "OverTime"
+  ],
+  "numerical_cols": [
+    "Age",
+    "DailyRate",
+    "DistanceFromHome",
+    "Education",
+    "EnvironmentSatisfaction",
+    "HourlyRate",
+    "JobInvolvement",
+    "JobLevel",
+    "JobSatisfaction",
+    "MonthlyIncome",
+    "MonthlyRate",
+    "NumCompaniesWorked",
+    "PercentSalaryHike",
+    "PerformanceRating",
+    "RelationshipSatisfaction",
+    "StockOptionLevel",
+    "TotalWorkingYears",
+    "TrainingTimesLastYear",
+    "WorkLifeBalance",
+    "YearsAtCompany",
+    "YearsInCurrentRole",
+    "YearsSinceLastPromotion",
+    "YearsWithCurrManager"
+  ],
+  "column_order": [
+    "Age",
+    "BusinessTravel",
+    "DailyRate",
+    "Department",
+    "DistanceFromHome",
+    "Education",
+    "EducationField",
+    "EnvironmentSatisfaction",
+    "Gender",
+    "HourlyRate",
+    "JobInvolvement",
+    "JobLevel",
+    "JobRole",
+    "JobSatisfaction",
+    "MaritalStatus",
+    "MonthlyIncome",
+    "MonthlyRate",
+    "NumCompaniesWorked",
+    "OverTime",
+    "PercentSalaryHike",
+    "PerformanceRating",
+    "RelationshipSatisfaction",
+    "StockOptionLevel",
+    "TotalWorkingYears",
+    "TrainingTimesLastYear",
+    "WorkLifeBalance",
+    "YearsAtCompany",
+    "YearsInCurrentRole",
+    "YearsSinceLastPromotion",
+    "YearsWithCurrManager"
+  ],
+  "final_approach": "Class weighting (scale_pos_weight)",
+  "features": {
+    "Age": {
+      "type": "numerical",
+      "min": 18,
+      "max": 60,
+      "default": 36
+    },
+    "DailyRate": {
+      "type": "numerical",
+      "min": 102,
+      "max": 1499,
+      "default": 802
+    },
+    "DistanceFromHome": {
+      "type": "numerical",
+      "min": 1,
+      "max": 29,
+      "default": 7
+    },
+    "Education": {
+      "type": "numerical",
+      "min": 1,
+      "max": 5,
+      "default": 3
+    },
+    "EnvironmentSatisfaction": {
+      "type": "numerical",
+      "min": 1,
+      "max": 4,
+      "default": 3
+    },
+    "HourlyRate": {
+      "type": "numerical",
+      "min": 30,
+      "max": 100,
+      "default": 66
+    },
+    "JobInvolvement": {
+      "type": "numerical",
+      "min": 1,
+      "max": 4,
+      "default": 3
+    },
+    "JobLevel": {
+      "type": "numerical",
+      "min": 1,
+      "max": 5,
+      "default": 2
+    },
+    "JobSatisfaction": {
+      "type": "numerical",
+      "min": 1,
+      "max": 4,
+      "default": 3
+    },
+    "MonthlyIncome": {
+      "type": "numerical",
+      "min": 1009,
+      "max": 19999,
+      "default": 4919
+    },
+    "MonthlyRate": {
+      "type": "numerical",
+      "min": 2094,
+      "max": 26999,
+      "default": 14235
+    },
+    "NumCompaniesWorked": {
+      "type": "numerical",
+      "min": 0,
+      "max": 9,
+      "default": 2
+    },
+    "PercentSalaryHike": {
+      "type": "numerical",
+      "min": 11,
+      "max": 25,
+      "default": 14
+    },
+    "PerformanceRating": {
+      "type": "numerical",
+      "min": 3,
+      "max": 4,
+      "default": 3
+    },
+    "RelationshipSatisfaction": {
+      "type": "numerical",
+      "min": 1,
+      "max": 4,
+      "default": 3
+    },
+    "StockOptionLevel": {
+      "type": "numerical",
+      "min": 0,
+      "max": 3,
+      "default": 1
+    },
+    "TotalWorkingYears": {
+      "type": "numerical",
+      "min": 0,
+      "max": 40,
+      "default": 10
+    },
+    "TrainingTimesLastYear": {
+      "type": "numerical",
+      "min": 0,
+      "max": 6,
+      "default": 3
+    },
+    "WorkLifeBalance": {
+      "type": "numerical",
+      "min": 1,
+      "max": 4,
+      "default": 3
+    },
+    "YearsAtCompany": {
+      "type": "numerical",
+      "min": 0,
+      "max": 40,
+      "default": 5
+    },
+    "YearsInCurrentRole": {
+      "type": "numerical",
+      "min": 0,
+      "max": 18,
+      "default": 3
+    },
+    "YearsSinceLastPromotion": {
+      "type": "numerical",
+      "min": 0,
+      "max": 15,
+      "default": 1
+    },
+    "YearsWithCurrManager": {
+      "type": "numerical",
+      "min": 0,
+      "max": 17,
+      "default": 3
+    },
+    "BusinessTravel": {
+      "type": "categorical",
+      "options": [
+        "Non-Travel",
+        "Travel_Frequently",
+        "Travel_Rarely"
+      ],
+      "default": "Travel_Rarely"
+    },
+    "Department": {
+      "type": "categorical",
+      "options": [
+        "Human Resources",
+        "Research & Development",
+        "Sales"
+      ],
+      "default": "Research & Development"
+    },
+    "EducationField": {
+      "type": "categorical",
+      "options": [
+        "Human Resources",
+        "Life Sciences",
+        "Marketing",
+        "Medical",
+        "Other",
+        "Technical Degree"
+      ],
+      "default": "Life Sciences"
+    },
+    "Gender": {
+      "type": "categorical",
+      "options": [
+        "Female",
+        "Male"
+      ],
+      "default": "Male"
+    },
+    "JobRole": {
+      "type": "categorical",
+      "options": [
+        "Healthcare Representative",
+        "Human Resources",
+        "Laboratory Technician",
+        "Manager",
+        "Manufacturing Director",
+        "Research Director",
+        "Research Scientist",
+        "Sales Executive",
+        "Sales Representative"
+      ],
+      "default": "Sales Executive"
+    },
+    "MaritalStatus": {
+      "type": "categorical",
+      "options": [
+        "Divorced",
+        "Married",
+        "Single"
+      ],
+      "default": "Married"
+    },
+    "OverTime": {
+      "type": "categorical",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "default": "No"
+    }
+  }
+}
